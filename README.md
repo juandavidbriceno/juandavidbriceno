@@ -7,4 +7,4 @@
 
 - 👯 I hope my site contributions are going to be helpful for the understanding of various data driven approaches within different scientific problematics.
 
-- 📫 Please reach me out by contacting me by email at : juan.david.briceno.guerrero@gmail.com. Don't hesite to search me if you have any doubt. If you are wondering to collab on a project, competition, or bootcamp, I'm interested about it, just send me a message.
+- 📫 Please reach me out by email at : juan.david.briceno.guerrero@gmail.com. Don't hesite to search me if you have any doubt. If you are wondering to collab on a project, competition, or bootcamp, I'm interested about it, just send me a message.
